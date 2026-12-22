@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alfred · Política de privacidad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="card">
+<h1>Política de privacidad</h1>
+<p class="lead">Última actualización: 21 de diciembre de 2026</p>
+
+<p>Alfred es una app de uso personal. Esta política explica qué datos usa, para qué, dónde se guardan y cómo borrarlos.</p>
+
+<h2>Qué datos usa Alfred</h2>
+<ul>
+<li><strong>Lo que el dueño carga en la app:</strong> pendientes, eventos, compras, vencimientos, notas y datos de mantenimiento.</li>
+<li><strong>Datos de Google Calendar, solo si el dueño conecta su cuenta:</strong> la lista de sus calendarios (permiso <code>calendar.calendarlist.readonly</code>) y sus eventos, para verlos, crearlos o modificarlos desde Alfred (permiso <code>calendar.events</code>). También el correo de la cuenta de Google conectada, para mostrar cuál está vinculada.</li>
+<li><strong>Datos de inicio de sesión:</strong> el correo y la contraseña de la cuenta de Alfred, gestionados por el servicio de autenticación.</li>
+</ul>
+
+<h2>Para qué se usan</h2>
+<p>Únicamente para que la app funcione para su dueño: mostrar su agenda, mantener sincronizados sus datos entre dispositivos y crear o cambiar eventos cuando se lo pide. Alfred no muestra publicidad, no vende datos ni los comparte con terceros salvo lo indicado abajo para el asistente, no los usa para entrenar modelos de inteligencia artificial y no los analiza con otros fines.</p>
+
+<h2>Asistente por chat</h2>
+<p>Si el dueño usa el chat de Alfred, el mensaje que escribe y los datos de la app necesarios para responderle (por ejemplo, sus pendientes o eventos del día) se envían a <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, el proveedor del modelo de inteligencia artificial, únicamente para generar esa respuesta. Ese envío solo ocurre cuando el dueño usa el chat. Los datos no se usan para entrenar modelos.</p>
+
+<h2>Dónde se guardan</h2>
+<p>Los datos se guardan en el teléfono del dueño y en una base de datos privada en <a href="https://supabase.com">Supabase</a>, protegida para que cada usuario solo pueda leer sus propios datos. El permiso de Google (token) se guarda en esa base, del lado del servidor, y nunca se expone en la app. La comunicación viaja cifrada (HTTPS).</p>
+
+<h2>Uso limitado de datos de Google</h2>
+<p>El uso y la transferencia a cualquier otra app de la información recibida de las API de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del usuario de los servicios de API de Google</a>, incluidos los requisitos de Uso Limitado (Limited Use).</p>
+
+<h2>Cómo borrar los datos o quitar el acceso</h2>
+<ul>
+<li>Desconectar Google desde la app, o quitar el acceso de Alfred en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Al hacerlo, Alfred deja de poder leer o escribir el calendario.</li>
+<li>Los datos guardados en Alfred se pueden borrar desde la app o pidiéndolo al responsable.</li>
+</ul>
+
+<h2>Contacto</h2>
+<p>Responsable: el desarrollador y único usuario de Alfred, <a href="https://github.com/matidercye-oss">matidercye-oss en GitHub</a>.</p>
+
+<div class="en">
+<h2>Privacy policy (English)</h2>
+<p>Alfred is a personal, non-commercial app. It stores the tasks, events, shopping lists, due dates and notes its owner enters. If the owner connects a Google account, Alfred reads the owner's calendar list (<code>calendar.calendarlist.readonly</code>) and reads, creates and edits calendar events at the owner's request (<code>calendar.events</code>), and stores the connected account's email address.</p>
+<p>Data is used only to provide the app's features to its owner. It is not sold, used for advertising, or used to train AI models, and it is not shared with third parties except as follows: when the owner uses Alfred's chat assistant, the owner's message and the app data needed to answer it are sent to Anthropic, the AI model provider, solely to generate that reply. Data is stored on the owner's device and in a private Supabase database with per-user access rules; the Google token is kept server-side and transmitted over HTTPS.</p>
+<p>Alfred's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>Access can be revoked at any time from the app or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Contact: <a href="https://github.com/matidercye-oss">matidercye-oss on GitHub</a>.</p>
+</div>
+
+<nav><a href="index.html">Inicio / Home</a><a href="terminos.html">Términos / Terms</a></nav>
+</div>
+</main>
+</body>
+</html>
